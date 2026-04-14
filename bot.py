@@ -42,7 +42,7 @@ async def monitor_screen():
         if color_diff(pixel, BASE_COLOR) > THRESHOLD:
             if time.time() - last_alert > 30:
                 last_alert = time.time()
-                await channel.send("un nigger mesta tocant")
+                await channel.send("@everyone, ens estan raidejant uwu")
 
         await asyncio.sleep(1)
 
