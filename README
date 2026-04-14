@@ -1,0 +1,31 @@
+ARK Parasaur Alert Bot
+Bot de Discord que detecta canvis visuals a la pantalla (pixel) a ARK i envia una alerta quan el paracer detecta un nigerià.
+
+Requisits
+Python 3
+Llibreries: pip install discord.py pillow
+
+
+Configuració
+Edita el codi:
+
+DISCORD_TOKEN = "TOKEN"
+
+CHANNEL_ID = 123456789
+
+PIXEL_X = no el se
+
+PIXEL_Y = no el se
+
+BASE_COLOR = (x, y, z) ---> no el se
+
+THRESHOLD = 30
+
+
+
+Executar
+python bot.py
+
+
+
+Depèn de la resolució de la pantalla
