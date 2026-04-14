@@ -4,7 +4,7 @@ from PIL import ImageGrab
 import time
 import getpass
 
-DISCORD_TOKEN = getpass.getpass("Introdueix el token de Discord: ")
+DISCORD_TOKEN = input("Introdueix el token de Discord: ")
 CHANNEL_ID = 1220889382727454812
 
 PIXEL_X = 1000
@@ -42,7 +42,7 @@ async def monitor_screen():
         if color_diff(pixel, BASE_COLOR) > THRESHOLD:
             if time.time() - last_alert > 30:
                 last_alert = time.time()
-                await channel.send("@everyone, ens estan raidejant")
+                await channel.send("un nigger mesta tocant")
 
         await asyncio.sleep(1)
 
